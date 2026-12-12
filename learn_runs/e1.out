@@ -1,0 +1,6 @@
+hand {"win": 0.5556, "games": 180, "longH": 3.967, "champH": 1.35}
+s3000x1 {"win": 0.5611, "games": 180, "longH": 3.772, "champH": 1.278}
+s3000x10 {"win": 0.5556, "games": 180, "longH": 3.739, "champH": 1.228}
+s1000x30 {"win": 0.5222, "games": 180, "longH": 3.661, "champH": 1.25}
+c30000 {"win": 0.4944, "games": 180, "longH": 3.733, "champH": 1.222}
+{"hand": {"win": 0.5556, "games": 180, "longH": 3.967, "champH": 1.35}, "s3000x1": {"win": 0.5611, "games": 180, "longH": 3.772, "champH": 1.278}, "s3000x10": {"win": 0.5556, "games": 180, "longH": 3.739, "champH": 1.228}, "s1000x30": {"win": 0.5222, "games": 180, "longH": 3.661, "champH": 1.25}, "c30000": {"win": 0.4944, "games": 180, "longH": 3.733, "champH": 1.222}}

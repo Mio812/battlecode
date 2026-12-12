@@ -1,0 +1,23 @@
+{
+ "val_samples": 50953,
+ "acc": 0.6725609875767864,
+ "baseline_straight": 0.3588405000686908,
+ "baseline_majority": 0.22245991403842758,
+ "recall_N": 0.6542567269519188,
+ "precision_N": 0.664873587950511,
+ "recall_E": 0.6889965526879717,
+ "precision_E": 0.6402043113150376,
+ "recall_S": 0.6689692293890733,
+ "precision_S": 0.668609342777728,
+ "recall_W": 0.6524532166464947,
+ "precision_W": 0.6585228340537493,
+ "recall_split": 0.8058303886925795,
+ "precision_split": 0.7930794644409668,
+ "recall_suicide": 0.3231114435302917,
+ "precision_suicide": 0.6153846153846154,
+ "sprint_rate_true": 0.18272818624973297,
+ "sprint_acc": 0.9527254527254527,
+ "acc_by_map": {
+  "autarky": 0.6725609875767864
+ }
+}

@@ -1,0 +1,9 @@
+{"map": "big_empty", "turns": 46269, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "default", "turns": 18404, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "default_small", "turns": 12359, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "devil", "turns": 18668, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "dilemma", "turns": 9402, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "queen_of_spades", "turns": 12139, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "schooltime", "turns": 29064, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "stronghold", "turns": 22844, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "trauma", "turns": 5223, "differ": 0, "uncaptured_or_extra": 0, "examples": []}

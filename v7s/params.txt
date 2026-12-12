@@ -1,0 +1,2 @@
+SEARCH_W 0.5
+DIAG 0

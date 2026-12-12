@@ -1,0 +1,25 @@
+{
+ "acc": 0.6984095817789122,
+ "n_val": 15279,
+ "baseline_straight": 0.37247202042018457,
+ "by_team": {
+  "213": 0.6984
+ },
+ "by_map": {
+  "default": 0.7055,
+  "dilemma": 0.6486,
+  "trophy": 0.6976
+ },
+ "recall_N": 0.6682,
+ "precision_N": 0.6943,
+ "recall_E": 0.7296,
+ "precision_E": 0.7024,
+ "recall_S": 0.7082,
+ "precision_S": 0.6988,
+ "recall_W": 0.7091,
+ "precision_W": 0.7039,
+ "recall_split": 0.6518,
+ "precision_split": 0.6691,
+ "recall_suicide": 0.1061,
+ "precision_suicide": 0.359
+}

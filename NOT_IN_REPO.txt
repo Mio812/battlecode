@@ -1,0 +1,12 @@
+# Files left out of this repo (data / weights / >size limit), largest first
+# source: C:\Users\Mio\Documents\battlecode
+       9.7 MB  sbx24\big_empty_sbx.replay
+       9.7 MB  sbx24\big_empty_nat.replay
+       9.6 MB  sbx24b\big_empty_sbx.replay
+       9.6 MB  sbx24b\big_empty_nat.replay
+       8.3 MB  learn_runs\fm_test\unsw.replay
+       8.1 MB  sbx25\big_empty_sbx.replay
+       8.1 MB  sbx25\big_empty_nat.replay
+       6.6 MB  sbx24\schooltime_sbx.replay
+       6.6 MB  sbx24\schooltime_nat.replay
+       5.6 MB  shadow\v5___.jsonl

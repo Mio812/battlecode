@@ -1,0 +1,5 @@
+t0 {"win": 0.5833, "games": 204, "longH": 2.255, "champH": 1.225}
+t1 {"win": 0.5196, "games": 204, "longH": 2.23, "champH": 1.201}
+t2 {"win": 0.5196, "games": 204, "longH": 2.407, "champH": 1.368}
+t3 {"win": 0.5147, "games": 204, "longH": 2.353, "champH": 1.118}
+{"t0": {"win": 0.5833, "games": 204, "longH": 2.255, "champH": 1.225}, "t1": {"win": 0.5196, "games": 204, "longH": 2.23, "champH": 1.201}, "t2": {"win": 0.5196, "games": 204, "longH": 2.407, "champH": 1.368}, "t3": {"win": 0.5147, "games": 204, "longH": 2.353, "champH": 1.118}}

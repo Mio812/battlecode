@@ -1,0 +1,6 @@
+p_hand {"win": 0.5147, "games": 204, "longH": 1.181, "champH": 0.701}
+p_q2 {"win": 0.5196, "games": 204, "longH": 1.284, "champH": 0.765}
+p_q2g {"win": 0.5294, "games": 204, "longH": 1.206, "champH": 0.696}
+p_q2s {"win": 0.5098, "games": 204, "longH": 1.299, "champH": 0.779}
+p_q2nh {"win": 0.5343, "games": 204, "longH": 1.299, "champH": 0.789}
+{"p_hand": {"win": 0.5147, "games": 204, "longH": 1.181, "champH": 0.701}, "p_q2": {"win": 0.5196, "games": 204, "longH": 1.284, "champH": 0.765}, "p_q2g": {"win": 0.5294, "games": 204, "longH": 1.206, "champH": 0.696}, "p_q2s": {"win": 0.5098, "games": 204, "longH": 1.299, "champH": 0.779}, "p_q2nh": {"win": 0.5343, "games": 204, "longH": 1.299, "champH": 0.789}}

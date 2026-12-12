@@ -1,0 +1,5 @@
+m0 {"win": 0.4853, "games": 204, "longH": 1.858, "champH": 0.951}
+m1 {"win": 0.4902, "games": 204, "longH": 2.324, "champH": 1.181}
+m3 {"win": 0.4804, "games": 204, "longH": 2.377, "champH": 1.123}
+m4 {"win": 0.4804, "games": 204, "longH": 1.892, "champH": 0.74}
+{"m0": {"win": 0.4853, "games": 204, "longH": 1.858, "champH": 0.951}, "m1": {"win": 0.4902, "games": 204, "longH": 2.324, "champH": 1.181}, "m3": {"win": 0.4804, "games": 204, "longH": 2.377, "champH": 1.123}, "m4": {"win": 0.4804, "games": 204, "longH": 1.892, "champH": 0.74}}

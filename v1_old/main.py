@@ -1,0 +1,326 @@
+"""UNSW Battlecode bot v1 - heuristic dragon.
+
+Per turn, every candidate move is scored by:
+  1. a hard safety filter  (kelp, any occupied tile incl. own tail -> fatal; portals -> last resort)
+  2. head-on risk          (enemy heads adjacent to the destination can trade us off)
+  3. time-aware flood fill (bodies free up as tails recede; reject pockets smaller than our length)
+  4. food                  (BFS distance to visible pearls / tiles about to spawn, remembered pearls)
+  5. exploration           (visit penalty + straight bonus, so dragons do not dither)
+Splitting is gated by length, team size, round and local safety. All weights live in params.py
+so the evaluation harness can A/B them.
+"""
+from collections import deque
+
+import helper as unswbc
+
+try:
+    from params import P
+except Exception:  # params.py missing -> defaults
+    P = {}
+
+
+def _cfg(key, default):
+    return P.get(key, default)
+
+
+SPLIT_MIN_LEN = _cfg("SPLIT_MIN_LEN", 8)   # split once at least this long
+SPLIT_CHILD = _cfg("SPLIT_CHILD", 3)       # child length
+SPLIT_UNTIL = _cfg("SPLIT_UNTIL", 350)     # stop splitting after this round (grow for the tiebreak)
+TEAM_CAP = _cfg("TEAM_CAP", 24)            # do not split beyond this many living dragons
+AREA_CAP = _cfg("AREA_CAP", 60)            # flood-fill cap
+W_EAT = _cfg("W_EAT", 400.0)
+W_PEARL = _cfg("W_PEARL", 250.0)
+W_FUTURE = _cfg("W_FUTURE", 120.0)
+W_MEMORY = _cfg("W_MEMORY", 30.0)
+W_HEADON = _cfg("W_HEADON", 3000.0)
+W_HEAD2 = _cfg("W_HEAD2", 150.0)
+W_TRAP = _cfg("W_TRAP", 1500.0)
+W_VISIT = _cfg("W_VISIT", 4.0)
+FUTURE_MAX = _cfg("FUTURE_MAX", 4)         # only chase spawns this imminent
+MEMORY_TTL = _cfg("MEMORY_TTL", 60)        # forget unseen pearls after this many rounds
+DEBUG = _cfg("DEBUG", False)
+
+DX = (0, 1, 0, -1)          # N, E, S, W
+DY = (-1, 0, 1, 0)
+OPP = (2, 3, 0, 1)
+LETTERS = "NESW"
+FACING = {"N": 0, "E": 1, "S": 2, "W": 3}
+INF = 10 ** 9
+
+ct = None
+game = None
+W = H = 0
+ME = -1
+MY_TEAM = ""
+kelp = set()        # (cell, dir) edges known to be kelp (both sides recorded)
+portals = set()     # (cell, dir) edges known to be portals
+visits = {}         # cell -> times this dragon's head stood there
+mem_pearls = {}     # cell -> round last seen holding a pearl
+
+
+def nb(c, d):
+    x = c % W
+    y = c // W
+    return ((y + DY[d]) % H) * W + (x + DX[d]) % W
+
+
+def tdist(a, b):
+    ax, ay = a % W, a // W
+    bx, by = b % W, b // W
+    dx = abs(ax - bx)
+    dy = abs(ay - by)
+    return min(dx, W - dx) + min(dy, H - dy)
+
+
+def parse():
+    """Turn the helper's raw window lines into compact structures (cheaper than Tile objects)."""
+    v = ct.vision
+    tl, bl, el = v._tile_lines, v._body_lines, v._edge_lines
+    win = [0] * 49
+    pearls = set()
+    ptime = {}
+    for i in range(49):
+        x, y, hp, pt = tl[i].split()
+        c = int(y) * W + int(x)
+        win[i] = c
+        if hp == "1":
+            pearls.add(c)
+        ptime[c] = int(pt)
+    hz = "".join(el[:8]).split()
+    vt = "".join(el[8:]).split()
+    for i in range(49):
+        r, k = divmod(i, 7)
+        c = win[i]
+        edges = (hz[r * 7 + k], vt[r * 8 + k + 1], hz[(r + 1) * 7 + k], vt[r * 8 + k])  # N E S W
+        for d in range(4):
+            e = edges[d]
+            if e == ".":
+                continue
+            if e == "w":
+                kelp.add((c, d))
+                kelp.add((nb(c, d), OPP[d]))
+            else:
+                portals.add((c, d))
+                portals.add((nb(c, d), OPP[d]))
+    occ = {}
+    for line in bl:
+        t, did, x, y, f, ih = line.split()
+        occ[int(y) * W + int(x)] = (t, int(did), FACING[f], ih == "1")
+    return win, set(win), pearls, ptime, occ
+
+
+def free_after(occ, win_border):
+    """Earliest BFS depth at which each occupied tile may be entered (bodies shift as tails recede).
+    Tiles we cannot order reliably stay blocked (absent from the dict -> INF)."""
+    by_id = {}
+    for c, o in occ.items():
+        by_id.setdefault(o[1], []).append(c)
+    fa = {}
+    my_tail = None
+    my_order = None
+    for did, segs in by_id.items():
+        segset = set(segs)
+        pointed = set()
+        for c in segs:
+            o = occ[c]
+            if not o[3]:
+                pointed.add(nb(c, o[2]))
+        tails = [c for c in segs if c not in pointed and not occ[c][3]]
+        if len(tails) != 1:
+            continue
+        tail = tails[0]
+        if did == ME:
+            if len(segs) != ct.length:
+                continue            # part of our own body is out of view
+        elif tail in win_border:
+            continue                # that dragon's body may continue out of view
+        order = []
+        c = tail
+        seen = set()
+        while c in segset and c not in seen:
+            seen.add(c)
+            order.append(c)
+            if occ[c][3]:
+                break
+            c = nb(c, occ[c][2])
+        for k, cell in enumerate(order):
+            fa[cell] = k + 2
+        if did == ME:
+            my_tail = tail
+            my_order = order
+    return fa, my_tail, my_order
+
+
+def explore(start, occ, fa, inwin, pearls, ptime):
+    """BFS from `start` (depth 1 = after our move). Returns area, pearl depth, future-pearl depth."""
+    q = deque([(start, 1)])
+    seen = {start}
+    area = 0
+    escaped = False
+    dp = None
+    df = None
+    while q:
+        c, depth = q.popleft()
+        area += 1
+        if dp is None and c in pearls:
+            dp = depth
+        if df is None and c not in occ:
+            t = ptime.get(c, -1)
+            if 0 <= t <= FUTURE_MAX and t <= depth:
+                df = depth
+        if area >= AREA_CAP:
+            break
+        for d in range(4):
+            if (c, d) in kelp or (c, d) in portals:
+                continue
+            n = nb(c, d)
+            if n in seen:
+                continue
+            seen.add(n)
+            if n not in inwin:
+                escaped = True          # reached unseen territory: assume open
+                continue
+            if n in occ and depth + 1 < fa.get(n, INF):
+                continue
+            q.append((n, depth + 1))
+    if escaped:
+        area = max(area, AREA_CAP)
+    return area, dp, df
+
+
+def enemy_heads(occ):
+    return [c for c, o in occ.items() if o[3] and o[0] != MY_TEAM]
+
+
+def try_split(head, occ, my_tail, my_order, heads):
+    L = ct.length
+    if game.round_num > SPLIT_UNTIL or L < SPLIT_MIN_LEN or my_tail is None:
+        return False
+    if ct.unit_count >= min(game.unit_limit, TEAM_CAP):
+        return False
+    if not ct.can_split(SPLIT_CHILD):
+        return False
+    for eh in heads:                      # we stand still this turn: nobody may reach us
+        if tdist(eh, head) <= 3:
+            return False
+    neck = my_order[1] if len(my_order) > 1 else None
+    for d in range(4):                    # the child (head = our tail) needs a free first step
+        if (my_tail, d) in kelp or (my_tail, d) in portals:
+            continue
+        n = nb(my_tail, d)
+        if n != neck and n not in occ:
+            ct.do_split(SPLIT_CHILD)
+            return True
+    return False
+
+
+def execute_turn():
+    head = ct.get_position()
+    head = head.y * W + head.x
+    win, inwin, pearls, ptime, occ = parse()
+    rnd = game.round_num
+
+    for c in win:                          # pearl memory
+        if c in pearls:
+            mem_pearls[c] = rnd
+        elif c in mem_pearls:
+            del mem_pearls[c]
+    for c in [c for c, r in mem_pearls.items() if rnd - r > MEMORY_TTL]:
+        del mem_pearls[c]
+
+    border = {win[i] for i in range(49) if i // 7 in (0, 6) or i % 7 in (0, 6)}
+    fa, my_tail, my_order = free_after(occ, border)
+    heads = enemy_heads(occ)
+    visits[head] = visits.get(head, 0) + 1
+
+    if try_split(head, occ, my_tail, my_order, heads):
+        return
+
+    target = None
+    if mem_pearls and not pearls:
+        target = min(mem_pearls, key=lambda c: tdist(head, c))
+
+    L = ct.length
+    cur = FACING[ct.get_dir().value]
+    best, best_s = None, -INF
+    for d in range(4):
+        if (head, d) in kelp:
+            continue                       # certain death
+        dest = nb(head, d)
+        if (head, d) in portals:
+            s = -5000.0                    # unknown landing: only if nothing else survives
+        elif dest in occ:
+            continue                       # body, head or our own tail: certain death
+        else:
+            area, dp, df = explore(dest, occ, fa, inwin, pearls, ptime)
+            s = 0.0
+            thr1 = 0
+            for dd in range(4):
+                if (dest, dd) in kelp:
+                    continue
+                o = occ.get(nb(dest, dd))
+                if o and o[3] and o[0] != MY_TEAM:
+                    thr1 += 1
+            s -= W_HEADON * thr1
+            s -= W_HEAD2 * sum(1 for eh in heads if tdist(eh, dest) == 2)
+            need = L + 1
+            if area < need:
+                s -= 500.0 + W_TRAP * (need - area) / need
+            s += min(area, AREA_CAP)
+            if dest in pearls:
+                s += W_EAT
+            elif dp:
+                s += W_PEARL / dp
+            if df:
+                s += W_FUTURE / df
+            if target is not None and tdist(dest, target) < tdist(head, target):
+                s += W_MEMORY
+            s -= W_VISIT * visits.get(dest, 0)
+            if d == cur:
+                s += 2.0
+        if s > best_s:
+            best, best_s = d, s
+
+    if best is None:                       # every move is fatal: pick anything legal-looking
+        best = cur
+    ct.make_move(unswbc.Direction.get_direction_list()[best])
+    if DEBUG:
+        ct.set_indicator_string(f"{LETTERS[best]} {best_s:.0f} L{L}")
+
+
+def main():
+    global ct, game, W, H, ME, MY_TEAM
+    ct, game = unswbc.init()
+    W, H = game.width, game.height
+    ME = ct.get_id()
+    MY_TEAM = ct.get_team().value
+    try:
+        while unswbc.update(ct, game):
+            try:
+                execute_turn()
+            except Exception as exc:       # never die of a bug: fall back to any open move
+                fallback(exc)
+            unswbc.end_turn()
+    except EOFError:
+        return
+
+
+def fallback(exc):
+    here = ct.get_position()
+    tile = ct.get_tile(here)
+    for d in unswbc.Direction.get_direction_list():
+        edge = tile.get_edge(d) if tile else None
+        if edge is not None and edge.get_edge_type() == unswbc.EdgeType.KELP:
+            continue
+        ahead = ct.get_tile(here.add_dir(d))
+        if ahead is None or ahead.get_dragon() is None:
+            ct.make_move(d)
+            break
+    else:
+        ct.make_move(unswbc.Direction.NORTH)
+    if DEBUG:
+        ct.output_log("fallback", repr(exc)[:120])
+
+
+if __name__ == "__main__":
+    main()

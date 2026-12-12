@@ -1,0 +1,28 @@
+building v24 to wasm with judge clang
+loaded wasm vs wasm in the judge's sandbox
+seed 0x0000000000000005
+running round 2/500 --  last: 184ms  eta: 1m32s  dragons: 1 vs 2
+round 19: bot 9 (team A) died: lost a head-to-head
+round 19: bot 2 (team B) died: lost a head-to-head
+round 24: bot 13 (team A) died: lost a head-to-head
+round 24: bot 6 (team B) died: lost a head-to-head
+round 25: bot 0 (team A) died: lost a head-to-head
+round 25: bot 4 (team B) died: lost a head-to-head
+round 34: bot 21 (team B) died: lost a head-to-head
+round 34: bot 20 (team A) died: lost a head-to-head
+round 37: bot 23 (team B) died: hit a wall
+round 38: bot 3 (team A) died: lost a head-to-head
+round 38: bot 7 (team B) died: lost a head-to-head
+round 43: bot 5 (team A) died: lost a head-to-head
+round 43: bot 18 (team B) died: lost a head-to-head
+round 43: bot 38 (team A) died: lost a head-to-head
+round 43: bot 33 (team B) died: lost a head-to-head
+running round 51/500 --  last: 14ms  eta: 5.3s  dragons: 1 vs 29
+round 54: bot 43 (team B) died: hit another dragon
+round 55: bot 51 (team B) died: hit a wall
+round 59: bot 24 (team A) died: lost a head-to-head
+round 59: bot 27 (team B) died: lost a head-to-head
+team B wins after 60 rounds (by elimination) (0.8s)
+team A points per turn: p50 4.3M  p99 4.9M  mean 4.3M  max 4.9M  (128 turns)
+team B points per turn: p50 3.9M  p99 4.4M  mean 3.9M  max 4.5M  (931 turns)
+wrote replay: sbx24\Colosseum_sbx.replay

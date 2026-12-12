@@ -1,0 +1,103 @@
+68 games
+
+srv_autarky A p/v24.exe|rl_opp/clean queen died r278 W; last decisions:
+   r274: *N v       15     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           W v     -408     area 60      e1 0 e2 0 thr 0 a1 0      near 4
+   r275:  N v    -4223     area 60      e1 1 e2 1 thr 0 a1 0      near 1
+          *E v    -2995     area 60      e1 0 e2 1 thr 0 a1 0      near 2
+   r276:  N v    -3806     area 60      e1 0 e2 1 thr 0 a1 0      near 2
+          *S v    -3582     area 60      e1 0 e2 2 thr 0 a1 0      near 2
+
+srv_autarky B p/v24.exe|rl_opp/clean queen died r164 H; last decisions:
+   r162:  N v      -20     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+          *E v       38     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           S v        2     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r163:  N v        6     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+          *E v       69     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           S v       24     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r164: *N v      106     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           E v       62     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           S v       55     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+
+srv_default2 A p/v24.exe|rl_opp/clean queen died r65 O; last decisions:
+   r62: *S v     -480     area 60      e1 0 e2 0 thr 0 a1 1      near 4
+   r63: *S v      590     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r64: *E v      175     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+
+srv_default2 B p/v24.exe|rl_opp/clean queen died r253 H; last decisions:
+   r251: *N v       96     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           E v       91     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           S v       -6     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r252:  N v       68     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+          *E v       74     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           W v        4     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r253: *N v       52     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           E v       22     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           S v       20     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+
+srv_devil B p/v24.exe|rl_opp/clean queen died r48 O; last decisions:
+   r45: *S v     -190     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r46: *S v     -252     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r47: *S v    -2485     area  1 TRAP e1 0 e2 0 thr 0 a1 1      near 6
+
+srv_dilemma A p/v24.exe|rl_opp/clean queen died r390 H; last decisions:
+   r388: *E v      -11     area 60      e1 0 e2 0 thr 0 a1 0      near 5
+   r389: *N v     -160     area 60      e1 0 e2 0 thr 0 a1 0      near 4
+   r390:  N v    -2466     area 60      e1 0 e2 1 thr 0 a1 0      near 2
+          *W v      172     area 60      e1 0 e2 0 thr 0 a1 0      near 4
+
+srv_dilemma B p/v24.exe|rl_opp/clean queen died r398 O; last decisions:
+   r395:  N v     -807     area 60      e1 0 e2 0 thr 0 a1 2      near 6
+          *W v     -237     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r396: *N v     -518     area 60      e1 0 e2 0 thr 0 a1 1      near 6
+           S v    -1751     area  9      e1 0 e2 0 thr 0 a1 1      near 6
+   r397: *N v    -2838     area  1 TRAP e1 0 e2 0 thr 0 a1 2      near 6
+
+srv_portals A p/v24.exe|rl_opp/clean queen died r106 H; last decisions:
+   r103: *W v    -2026     area 60      e1 0 e2 1 thr 0 a1 0      near 2
+   r105: *S v    -1430     area 60      e1 0 e2 0 thr 0 a1 0      near 3
+   r106: *E v    -1826     area 60      e1 1 e2 0 thr 0 a1 0      near 1
+
+srv_portals B p/v24.exe|rl_opp/clean queen died r168 O; last decisions:
+   r165: *N v     -382     area 60      e1 0 e2 0 thr 0 a1 0      near 5
+           W v    -1132     area 60      e1 0 e2 0 thr 0 a1 0      near 3
+   r166: *W v     -273     area 60      e1 0 e2 0 thr 0 a1 0      near 5
+   r167: *N v      -23     area 60      e1 0 e2 0 thr 0 a1 0      near 5
+           S v     -943     area 60      e1 0 e2 0 thr 0 a1 0      near 3
+           W v     -962     area 60      e1 0 e2 0 thr 0 a1 0      near 3
+
+srv_slithery B p/v24.exe|rl_opp/clean queen died r401 W; last decisions:
+   r397: *N v       16     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+           W v      -28     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r398: *W v    -1730     area  4 TRAP e1 0 e2 0 thr 0 a1 0      near 6
+   r399: *N v    -1582     area  1 TRAP e1 0 e2 0 thr 0 a1 0      near 6
+           S v    -2356     area  3 TRAP e1 0 e2 0 thr 0 a1 0      near 4
+
+srv_trauma A p/v24.exe|rl_opp/clean queen died r139 W; last decisions:
+   r136:  S v   -10470     area  1 TRAP e1 0 e2 1 thr 0 a1 0 DEAD near 2
+          *W v    -2704     area  6      e1 0 e2 0 thr 0 a1 0      near 4
+   r137: *W v     -821     area 60      e1 0 e2 0 thr 0 a1 0      near 4
+   r138: *W v      -33     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+
+srv_trauma B p/v24.exe|rl_opp/clean queen died r193 W; last decisions:
+   r190: *E v     -146     area 60      e1 0 e2 0 thr 0 a1 0      near 4
+   r191: *E v    -1657     area  4      e1 0 e2 0 thr 0 a1 0      near 6
+   r192: *N v       70     area 60      e1 0 e2 0 thr 0 a1 0      near 5
+
+srv_maze B q2opp.exe|rl_opp/q2opp queen died r130 S; last decisions:
+   r127:  E v     -149     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+          *S v     -116     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r128:  E v    -1638     area  7      e1 0 e2 0 thr 0 a1 0      near 6
+          *S v       45     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+   r129: *S v      -52     area 60      e1 0 e2 0 thr 0 a1 0      near 6
+
+    13  alive
+    11  ('W', 'chosen trapped', 'no safe-looking alternative')
+    10  ('H', 'chosen open', 'no safe-looking alternative')
+     9  ('O', 'chosen trapped', 'no safe-looking alternative')
+     6  ('O', 'chosen open', 'no safe-looking alternative')
+     6  ('O', 'chosen open', 'had a safe-looking alternative')
+     6  ('W', 'chosen open', 'no safe-looking alternative')
+     4  ('H', 'chosen open', 'had a safe-looking alternative')
+     2  ('W', 'chosen open', 'had a safe-looking alternative')
+     1  ('S', 'chosen open', 'no safe-looking alternative')

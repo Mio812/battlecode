@@ -1,0 +1,30 @@
+{"gen": 1, "fit_mean": 0.928, "fit_best": 1.0274, "cov_mean": 0.5604, "secs": 120.5}
+{"gen": 2, "fit_mean": 0.9025, "fit_best": 1.0394, "cov_mean": 0.5456, "secs": 105.7}
+{"gen": 3, "fit_mean": 0.8939, "fit_best": 1.0064, "cov_mean": 0.5295, "secs": 116.7}
+{"gen": 4, "fit_mean": 0.8082, "fit_best": 0.8781, "cov_mean": 0.5162, "secs": 97.6}
+{"gen": 5, "fit_mean": 0.8009, "fit_best": 0.9462, "cov_mean": 0.4935, "secs": 126.9}
+{"gen": 6, "fit_mean": 0.8983, "fit_best": 1.0153, "cov_mean": 0.5657, "secs": 113.5}
+{"gen": 7, "fit_mean": 0.9049, "fit_best": 0.9784, "cov_mean": 0.5331, "secs": 96.9}
+{"gen": 8, "fit_mean": 0.7504, "fit_best": 0.889, "cov_mean": 0.4937, "secs": 109.7}
+{"gen": 9, "fit_mean": 0.8416, "fit_best": 0.9582, "cov_mean": 0.5073, "secs": 105.5}
+{"gen": 10, "fit_mean": 0.794, "fit_best": 0.8647, "cov_mean": 0.5096, "secs": 108.8, "val_gain": 0.0329, "val_cov": 0.5555, "val_share": 0.6583, "best": "+0.0329 @ gen 10"}
+{"gen": 11, "fit_mean": 0.8829, "fit_best": 0.9917, "cov_mean": 0.5437, "secs": 112.3}
+{"gen": 12, "fit_mean": 0.8796, "fit_best": 0.9537, "cov_mean": 0.5566, "secs": 120.9}
+{"gen": 13, "fit_mean": 0.8498, "fit_best": 0.9518, "cov_mean": 0.5184, "secs": 105.5}
+{"gen": 14, "fit_mean": 0.9015, "fit_best": 0.9613, "cov_mean": 0.544, "secs": 126.3}
+{"gen": 15, "fit_mean": 0.9159, "fit_best": 1.07, "cov_mean": 0.5382, "secs": 122.3}
+{"gen": 16, "fit_mean": 0.8444, "fit_best": 0.9132, "cov_mean": 0.5174, "secs": 135.3}
+{"gen": 17, "fit_mean": 0.9399, "fit_best": 0.9791, "cov_mean": 0.5592, "secs": 137.9}
+{"gen": 18, "fit_mean": 0.9635, "fit_best": 1.0447, "cov_mean": 0.565, "secs": 135.8}
+{"gen": 19, "fit_mean": 0.9361, "fit_best": 1.02, "cov_mean": 0.5556, "secs": 111.3}
+{"gen": 20, "fit_mean": 0.8766, "fit_best": 0.9547, "cov_mean": 0.5552, "secs": 163.2, "val_gain": -0.0001, "val_cov": 0.5526, "val_share": 0.6269, "best": "+0.0329 @ gen 10", "wins_C": "24/32", "wins_A": "20/32"}
+{"gen": 21, "fit_mean": 0.9438, "fit_best": 1.0836, "cov_mean": 0.5668, "secs": 171.2}
+{"gen": 22, "fit_mean": 0.9104, "fit_best": 1.0432, "cov_mean": 0.5474, "secs": 192.3}
+{"gen": 23, "fit_mean": 0.866, "fit_best": 0.9745, "cov_mean": 0.5221, "secs": 173.9}
+{"gen": 24, "fit_mean": 0.878, "fit_best": 0.973, "cov_mean": 0.5509, "secs": 166.5}
+{"gen": 25, "fit_mean": 0.8476, "fit_best": 0.9249, "cov_mean": 0.5439, "secs": 107.2}
+{"gen": 26, "fit_mean": 0.8796, "fit_best": 0.9951, "cov_mean": 0.5486, "secs": 124.5}
+{"gen": 27, "fit_mean": 0.8891, "fit_best": 0.9464, "cov_mean": 0.5365, "secs": 106.3}
+{"gen": 28, "fit_mean": 0.9028, "fit_best": 1.0411, "cov_mean": 0.5693, "secs": 126.6}
+{"gen": 29, "fit_mean": 0.8806, "fit_best": 0.9469, "cov_mean": 0.531, "secs": 141.2}
+{"gen": 30, "fit_mean": 0.8016, "fit_best": 0.9243, "cov_mean": 0.5104, "secs": 144.7, "val_gain": 0.0027, "val_cov": 0.5614, "val_share": 0.6252, "best": "+0.0329 @ gen 10", "stop": "patience: no validation gain of 0.01 in 20 generations"}

@@ -1,0 +1,36 @@
+{
+ "acc": 0.7255086883738476,
+ "n_val": 212065,
+ "baseline_straight": 0.4350552896517577,
+ "by_team": {
+  "213": 0.6543,
+  "280": 0.7566,
+  "306": 0.6889,
+  "470": 0.7545,
+  "801": 0.729
+ },
+ "by_map": {
+  "autarky": 0.6622,
+  "default": 0.7157,
+  "devil": 0.7999,
+  "dilemma": 0.8364,
+  "portals": 0.7137,
+  "queen_of_spades": 0.7588,
+  "schooltime": 0.6955,
+  "slithery_fight": 0.7084,
+  "trauma": 0.7934,
+  "trophy": 0.6593
+ },
+ "recall_N": 0.7266,
+ "precision_N": 0.7371,
+ "recall_E": 0.7115,
+ "precision_E": 0.712,
+ "recall_S": 0.7452,
+ "precision_S": 0.7297,
+ "recall_W": 0.7279,
+ "precision_W": 0.7172,
+ "recall_split": 0.7363,
+ "precision_split": 0.7918,
+ "recall_suicide": 0.244,
+ "precision_suicide": 0.3869
+}

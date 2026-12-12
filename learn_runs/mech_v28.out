@@ -1,0 +1,16 @@
+base: 48 games  won 18  blocked by our bodies 41.9 per 1000 seg-rounds  ate per dragon-round 0.0869  material at 150 122.9  coverage 36.5%  near2 34.1%  dragons@149 41.1  lost/game 263.3  dead-end deaths/game 32.3  deaths/game head-:23.4,wall:71.5,other:13.4,self:1.7,no va:0.0  spawned in view of all 475/game
+   head-on trade (length of 6+ dragons lost, per game): theirs 72.6  ours 58.4
+   round-500 games 48: won 18  longest us 33.4 them 37.2  total us 170 them 181  lost with more total: 10  our longest ate in rounds 330-499 30.0 (the others 460.1)
+   our deliberate feeding (length) per 50 rounds from 250: r250:0 r300:29 r350:25 r400:33 r450:39   champion at r300:12.3 r350:17.0 r400:23.1 r450:27.9
+   longest dragon handed over after dying by 'wall' (rounds 200+) per round-500 game: 7.6
+   champion resets (longest drops 3+ with a new id, rounds 200+) per round-500 game: 0.60, length lost 3.9: died: head-on 0.17, died: other body 0.15, died: wall 0.15, split 0.12, died: self 0.02
+   our deaths of length >= 10 after round 300, per round-500 game: head-on 1.40, no valid action 0.98, other body 0.23, self 0.10;  THEIR 10+ dragons killed by head-on after 300: 1.96
+candV28: 48 games  won 22  blocked by our bodies 40.3 per 1000 seg-rounds  ate per dragon-round 0.0849  material at 150 126.8  coverage 37.1%  near2 33.5%  dragons@149 41.1  lost/game 254.4  dead-end deaths/game 29.5  deaths/game head-:23.5,wall:68.3,other:13.2,self:1.4,no va:0.0  spawned in view of all 475/game
+   head-on trade (length of 6+ dragons lost, per game): theirs 70.5  ours 68.9
+   round-500 games 48: won 22  longest us 35.7 them 39.3  total us 177 them 171  lost with more total: 13  our longest ate in rounds 330-499 30.8 (the others 433.7)
+   our deliberate feeding (length) per 50 rounds from 250: r250:0 r300:36 r350:26 r400:29 r450:42   champion at r300:12.2 r350:18.4 r400:24.6 r450:28.5
+   longest dragon handed over after dying by 'wall' (rounds 200+) per round-500 game: 6.7
+   champion resets (longest drops 3+ with a new id, rounds 200+) per round-500 game: 0.71, length lost 4.3: died: head-on 0.35, died: wall 0.15, died: other body 0.15, split 0.04, died: self 0.02
+   our deaths of length >= 10 after round 300, per round-500 game: head-on 1.65, no valid action 1.35, other body 0.19, self 0.02;  THEIR 10+ dragons killed by head-on after 300: 1.71
+paired candV28: won 12 games base lost, lost 8 games base won
+   o_austra 4->4 (+1)  o_island 4->3 (+3)  o_maze 2->3 (+0)  o_slithe 2->4 (+16)  o_trauma 3->4 (-2)  o_unsw 3->4 (+6)

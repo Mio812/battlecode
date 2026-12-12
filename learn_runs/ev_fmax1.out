@@ -1,0 +1,5 @@
+g0 {"win": 0.4657, "games": 204, "longH": 2.069, "champH": 0.985}
+g1 {"win": 0.4853, "games": 204, "longH": 1.99, "champH": 1.005}
+g2 {"win": 0.5, "games": 204, "longH": 2.064, "champH": 0.995}
+g3 {"win": 0.4853, "games": 204, "longH": 1.858, "champH": 0.951}
+{"g0": {"win": 0.4657, "games": 204, "longH": 2.069, "champH": 0.985}, "g1": {"win": 0.4853, "games": 204, "longH": 1.99, "champH": 1.005}, "g2": {"win": 0.5, "games": 204, "longH": 2.064, "champH": 0.995}, "g3": {"win": 0.4853, "games": 204, "longH": 1.858, "champH": 0.951}}

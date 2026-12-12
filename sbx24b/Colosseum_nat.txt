@@ -1,0 +1,56 @@
+loaded c/c++ vs c/c++
+without --sandbox the seed repeats the pearls but not the bots' own random numbers
+seed 0x0000000000000007
+running round 2/500 --  last: 25ms  eta: 12.8s  dragons: 1 vs 2
+round 21: bot 3 (team A) died: lost a head-to-head
+round 21: bot 6 (team B) died: lost a head-to-head
+round 24: bot 1 (team B) died: hit a wall
+round 25: bot 5 (team A) died: lost a head-to-head
+round 25: bot 10 (team B) died: lost a head-to-head
+round 28: bot 11 (team A) died: lost a head-to-head
+round 28: bot 2 (team B) died: lost a head-to-head
+round 29: bot 4 (team B) died: lost a head-to-head
+round 29: bot 0 (team A) died: lost a head-to-head
+round 34: bot 12 (team B) died: lost a head-to-head
+round 34: bot 14 (team A) died: lost a head-to-head
+round 39: bot 19 (team A) died: hit itself
+running round 51/500 --  last: 15ms  eta: 3.7s  dragons: 18 vs 3
+round 50: bot 23 (team A) died: hit a wall
+round 54: bot 15 (team A) died: hit a wall
+round 55: bot 21 (team A) died: lost a head-to-head
+round 55: bot 31 (team A) died: lost a head-to-head
+round 57: bot 9 (team B) died: lost a head-to-head
+round 57: bot 39 (team A) died: lost a head-to-head
+round 59: bot 47 (team A) died: lost a head-to-head
+round 59: bot 29 (team B) died: lost a head-to-head
+round 60: bot 49 (team A) died: lost a head-to-head
+round 60: bot 26 (team A) died: lost a head-to-head
+round 61: bot 30 (team A) died: hit a wall
+round 63: bot 48 (team B) died: lost a head-to-head
+round 63: bot 16 (team A) died: lost a head-to-head
+round 65: bot 25 (team A) died: hit another dragon
+round 68: bot 46 (team A) died: hit another dragon
+round 68: bot 54 (team A) died: hit another dragon
+round 69: bot 44 (team B) died: lost a head-to-head
+round 69: bot 41 (team A) died: lost a head-to-head
+round 69: bot 17 (team A) died: lost a head-to-head
+round 69: bot 55 (team A) died: lost a head-to-head
+round 72: bot 18 (team A) died: hit another dragon
+round 73: bot 51 (team A) died: hit another dragon
+round 74: bot 27 (team A) died: hit another dragon
+round 77: bot 63 (team A) died: hit a wall
+round 77: bot 68 (team A) died: lost a head-to-head
+round 77: bot 70 (team A) died: lost a head-to-head
+round 78: bot 7 (team A) died: hit a wall
+round 78: bot 64 (team A) died: hit a wall
+round 79: bot 66 (team A) died: hit itself
+round 80: bot 58 (team A) died: hit another dragon
+round 81: bot 13 (team A) died: lost a head-to-head
+round 81: bot 40 (team A) died: lost a head-to-head
+round 83: bot 76 (team A) died: hit another dragon
+round 84: bot 78 (team A) died: hit another dragon
+round 85: bot 24 (team B) died: lost a head-to-head
+round 85: bot 37 (team A) died: lost a head-to-head
+round 85: bot 81 (team A) died: hit another dragon
+team A wins after 86 rounds (by elimination) (1.4s)
+wrote replay: sbx24b\Colosseum_nat.replay

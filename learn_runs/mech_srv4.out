@@ -1,0 +1,16 @@
+base: 48 games  won 25  blocked by our bodies 10.9 per 1000 seg-rounds  ate per dragon-round 0.1235  material at 150 3.2  coverage 33.5%  near2 41.0%  dragons@149 1.6  lost/game 57.0  dead-end deaths/game 0.0  deaths/game head-:15.4,wall:1.7,other:4.8,self:0.8,no va:0.0  spawned in view of all 74/game
+   head-on trade (length of 6+ dragons lost, per game): theirs 0.6  ours 0.9
+   round-500 games 24: won 12  longest us 2.4 them 2.5  total us 5 them 5  lost with more total: 12  our longest ate in rounds 330-499 0.0 (the others 0.0)
+   our deliberate feeding (length) per 50 rounds from 250: r250:0 r300:0 r350:0 r400:0 r450:0   champion at r300:2.1 r350:2.4 r400:2.4 r450:2.4
+   longest dragon handed over after dying by 'wall' (rounds 200+) per round-500 game: 0.0
+   champion resets (longest drops 3+ with a new id, rounds 200+) per round-500 game: 0.00, length lost 0.0: 
+   our deaths of length >= 10 after round 300, per round-500 game: ;  THEIR 10+ dragons killed by head-on after 300: 0.00
+candV25Q2: 48 games  won 8  blocked by our bodies 13.1 per 1000 seg-rounds  ate per dragon-round 0.1102  material at 150 2.7  coverage 28.8%  near2 33.7%  dragons@149 1.3  lost/game 52.9  dead-end deaths/game 0.0  deaths/game head-:13.3,wall:1.4,other:4.5,self:0.9,no va:0.0  spawned in view of all 77/game
+   head-on trade (length of 6+ dragons lost, per game): theirs 0.9  ours 1.5
+   round-500 games 18: won 3  longest us 2.2 them 2.3  total us 3 them 6  lost with more total: 0  our longest ate in rounds 330-499 0.0 (the others 0.0)
+   our deliberate feeding (length) per 50 rounds from 250: r250:0 r300:0 r350:0 r400:0 r450:0   champion at r300:2.2 r350:2.2 r400:2.2 r450:2.2
+   longest dragon handed over after dying by 'wall' (rounds 200+) per round-500 game: 0.0
+   champion resets (longest drops 3+ with a new id, rounds 200+) per round-500 game: 0.00, length lost 0.0: 
+   our deaths of length >= 10 after round 300, per round-500 game: ;  THEIR 10+ dragons killed by head-on after 300: 0.00
+paired candV25Q2: won 3 games base lost, lost 20 games base won
+   Colosseu 7->2 (+0)  arena 6->3 (+0)  srv_defa 6->0 (+0)  srv_devi 6->3 (-2)

@@ -1,0 +1,5 @@
+srv_q2b {"win": 0.5444, "games": 180, "longH": 2.533, "champH": 0.722}
+srv_q2g {"win": 0.5444, "games": 180, "longH": 2.533, "champH": 0.722}
+srv_q2s {"win": 0.55, "games": 180, "longH": 2.739, "champH": 0.778}
+srv_q2nh {"win": 0.5611, "games": 180, "longH": 2.578, "champH": 0.711}
+{"srv_q2b": {"win": 0.5444, "games": 180, "longH": 2.533, "champH": 0.722}, "srv_q2g": {"win": 0.5444, "games": 180, "longH": 2.533, "champH": 0.722}, "srv_q2s": {"win": 0.55, "games": 180, "longH": 2.739, "champH": 0.778}, "srv_q2nh": {"win": 0.5611, "games": 180, "longH": 2.578, "champH": 0.711}}

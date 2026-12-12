@@ -1,0 +1,4 @@
+hand {"win": 0.5556, "games": 180, "longH": 3.967, "champH": 1.35}
+evade_all {"win": 0.5333, "games": 180, "longH": 3.439, "champH": 1.144}
+evade_champ {"win": 0.5389, "games": 180, "longH": 3.717, "champH": 1.1}
+{"hand": {"win": 0.5556, "games": 180, "longH": 3.967, "champH": 1.35}, "evade_all": {"win": 0.5333, "games": 180, "longH": 3.439, "champH": 1.144}, "evade_champ": {"win": 0.5389, "games": 180, "longH": 3.717, "champH": 1.1}}

@@ -1,0 +1,6 @@
+r_hand {"win": 0.4902, "games": 204, "longH": 1.083, "champH": 0.652}
+r_q2 {"win": 0.5049, "games": 204, "longH": 1.044, "champH": 0.564}
+r_room {"win": 0.5392, "games": 204, "longH": 1.24, "champH": 0.784}
+r_rc {"win": 0.5098, "games": 204, "longH": 1.069, "champH": 0.642}
+r_rct {"win": 0.5343, "games": 204, "longH": 1.162, "champH": 0.701}
+{"r_hand": {"win": 0.4902, "games": 204, "longH": 1.083, "champH": 0.652}, "r_q2": {"win": 0.5049, "games": 204, "longH": 1.044, "champH": 0.564}, "r_room": {"win": 0.5392, "games": 204, "longH": 1.24, "champH": 0.784}, "r_rc": {"win": 0.5098, "games": 204, "longH": 1.069, "champH": 0.642}, "r_rct": {"win": 0.5343, "games": 204, "longH": 1.162, "champH": 0.701}}

@@ -1,0 +1,11 @@
+{"gen": 1, "fit_mean": 1.0153, "fit_best": 1.4158, "win_mean": 0.6214, "m100_mean": 52.3, "games": 140, "secs": 379.8}
+{"gen": 2, "fit_mean": 0.973, "fit_best": 1.3774, "win_mean": 0.6071, "m100_mean": 43.0, "games": 140, "secs": 362.7}
+{"gen": 3, "fit_mean": 1.0463, "fit_best": 1.2862, "win_mean": 0.6214, "m100_mean": 55.7, "games": 140, "secs": 258.1}
+{"gen": 4, "fit_mean": 1.1445, "fit_best": 1.3622, "win_mean": 0.7286, "m100_mean": 53.8, "games": 140, "secs": 223.8}
+{"gen": 5, "fit_mean": 0.9045, "fit_best": 1.1474, "win_mean": 0.5714, "m100_mean": 51.1, "games": 140, "secs": 240.9}
+{"gen": 6, "fit_mean": 1.0499, "fit_best": 1.2575, "win_mean": 0.6357, "m100_mean": 50.5, "games": 140, "secs": 261.8}
+{"gen": 7, "fit_mean": 1.0313, "fit_best": 1.3876, "win_mean": 0.6429, "m100_mean": 50.5, "games": 140, "secs": 260.1}
+{"gen": 8, "fit_mean": 1.0417, "fit_best": 1.262, "win_mean": 0.6643, "m100_mean": 48.4, "games": 140, "secs": 279.6}
+{"gen": 9, "fit_mean": 0.8891, "fit_best": 1.2435, "win_mean": 0.5286, "m100_mean": 48.9, "games": 140, "secs": 177.8}
+{"gen": 10, "fit_mean": 1.008, "fit_best": 1.2935, "win_mean": 0.6429, "m100_mean": 46.4, "games": 140, "secs": 220.1, "holdout": "0.879 (A 0.836, gain +0.043)", "holdout_by_opp": {"v8bc.exe": 0.719, "bc2_team306.npz": 0.922, "bc3_a.npz": 0.891, "bc2_team280.npz": 0.984}, "best_gain": "+0.043 @ gen 10"}
+{"gen": 11, "fit_mean": 1.2331, "fit_best": 1.4446, "win_mean": 0.7429, "m100_mean": 65.4, "games": 140, "secs": 230.2}

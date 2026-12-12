@@ -1,0 +1,15 @@
+preparing judge clang for this machine
+  clang (1 of 2)...
+  clang (1 of 2): 24s
+  wasm-ld (2 of 2)...
+  wasm-ld (2 of 2): 14s
+building v25 to wasm with judge clang
+loaded wasm vs wasm in the judge's sandbox
+seed 0x0000000000000007
+running round 2/500 --  last: 137ms  eta: 1m08s  dragons: 1 vs 2
+round 29: bot 0 (team A) died: lost a head-to-head
+round 29: bot 4 (team B) died: lost a head-to-head
+team B wins after 30 rounds (by elimination) (0.3s)
+team A points per turn: p50 5.4M  p99 5.7M  mean 5.4M  max 5.7M  (30 turns)
+team B points per turn: p50 4.3M  p99 4.8M  mean 4.3M  max 4.9M  (122 turns)
+wrote replay: sbx25\Colosseum_sbx.replay

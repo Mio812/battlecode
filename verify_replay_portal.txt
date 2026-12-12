@@ -1,0 +1,8 @@
+{"map": "autarky", "turns": 16636, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "default", "turns": 11991, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "dilemma", "turns": 9510, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "queen_of_spades", "turns": 8776, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "schooltime", "turns": 26938, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "stronghold", "turns": 358, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "trauma", "turns": 79, "differ": 0, "uncaptured_or_extra": 0, "examples": []}
+{"map": "trophy", "turns": 20319, "differ": 0, "uncaptured_or_extra": 0, "examples": []}

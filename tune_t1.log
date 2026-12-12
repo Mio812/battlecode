@@ -1,0 +1,128 @@
+{"gen": 2, "fit_mean": 0.8459, "fit_best": 1.2628, "win_mean": 0.4929, "m100_mean": 49.9, "games": 140, "secs": 264.8}
+{"gen": 3, "fit_mean": 0.9891, "fit_best": 1.1778, "win_mean": 0.6071, "m100_mean": 50.1, "games": 140, "secs": 219.3}
+{"gen": 4, "fit_mean": 1.0994, "fit_best": 1.4829, "win_mean": 0.6929, "m100_mean": 56.0, "games": 140, "secs": 204.4}
+{"gen": 5, "fit_mean": 0.9448, "fit_best": 1.2208, "win_mean": 0.5571, "m100_mean": 49.1, "games": 140, "secs": 234.6}
+{"gen": 6, "fit_mean": 0.7606, "fit_best": 0.961, "win_mean": 0.4214, "m100_mean": 49.7, "games": 140, "secs": 231.5}
+{"gen": 7, "fit_mean": 0.9174, "fit_best": 1.1714, "win_mean": 0.55, "m100_mean": 43.7, "games": 140, "secs": 257.1}
+{"gen": 8, "fit_mean": 1.1109, "fit_best": 1.4301, "win_mean": 0.6857, "m100_mean": 59.2, "games": 140, "secs": 373.7}
+{"gen": 9, "fit_mean": 1.0939, "fit_best": 1.3744, "win_mean": 0.6714, "m100_mean": 55.3, "games": 140, "secs": 390.6}
+{"gen": 10, "fit_mean": 1.0615, "fit_best": 1.3821, "win_mean": 0.6643, "m100_mean": 56.4, "games": 140, "secs": 443.8, "vs_v62": "23/40", "vs_v62_m100": 50.4, "vs_bc2": "28/40", "vs_bc2_m100": 52.4}
+{"gen": 11, "fit_mean": 1.0254, "fit_best": 1.3259, "win_mean": 0.6286, "m100_mean": 47.5, "games": 140, "secs": 387.2}
+{"gen": 12, "fit_mean": 0.9152, "fit_best": 1.1984, "win_mean": 0.55, "m100_mean": 50.4, "games": 140, "secs": 448.4}
+{"gen": 13, "fit_mean": 0.8308, "fit_best": 1.1051, "win_mean": 0.5071, "m100_mean": 50.7, "games": 140, "secs": 368.9}
+{"gen": 14, "fit_mean": 0.9721, "fit_best": 1.1492, "win_mean": 0.55, "m100_mean": 54.3, "games": 140, "secs": 511.1}
+{"gen": 15, "fit_mean": 1.0625, "fit_best": 1.2686, "win_mean": 0.6357, "m100_mean": 51.4, "games": 140, "secs": 428.3}
+{"gen": 16, "fit_mean": 0.8862, "fit_best": 1.1642, "win_mean": 0.5071, "m100_mean": 55.6, "games": 140, "secs": 321.1}
+{"gen": 17, "fit_mean": 0.9578, "fit_best": 1.2583, "win_mean": 0.5786, "m100_mean": 52.7, "games": 140, "secs": 232.0}
+{"gen": 18, "fit_mean": 0.8741, "fit_best": 1.0558, "win_mean": 0.5, "m100_mean": 55.2, "games": 140, "secs": 371.7}
+{"gen": 19, "fit_mean": 0.8706, "fit_best": 1.271, "win_mean": 0.5143, "m100_mean": 51.2, "games": 140, "secs": 286.3}
+{"gen": 20, "fit_mean": 0.8564, "fit_best": 1.1965, "win_mean": 0.5143, "m100_mean": 47.1, "games": 140, "secs": 413.9, "vs_v62": "20/40", "vs_v62_m100": 51.4, "vs_bc2": "26/40", "vs_bc2_m100": 56.3}
+{"gen": 21, "fit_mean": 0.9747, "fit_best": 1.1889, "win_mean": 0.6, "m100_mean": 49.9, "games": 140, "secs": 286.4}
+{"gen": 22, "fit_mean": 0.7049, "fit_best": 1.0702, "win_mean": 0.3643, "m100_mean": 51.5, "games": 140, "secs": 271.9}
+{"gen": 23, "fit_mean": 0.9455, "fit_best": 1.2223, "win_mean": 0.5786, "m100_mean": 47.8, "games": 140, "secs": 232.1}
+{"gen": 24, "fit_mean": 1.139, "fit_best": 1.3139, "win_mean": 0.7071, "m100_mean": 61.6, "games": 140, "secs": 211.6}
+{"gen": 25, "fit_mean": 0.9579, "fit_best": 1.1655, "win_mean": 0.6071, "m100_mean": 47.6, "games": 140, "secs": 209.7}
+{"gen": 26, "fit_mean": 0.8361, "fit_best": 1.0983, "win_mean": 0.475, "m100_mean": 51.8, "games": 140, "secs": 287.5}
+{"gen": 27, "fit_mean": 1.1289, "fit_best": 1.4112, "win_mean": 0.6929, "m100_mean": 55.9, "games": 140, "secs": 234.3}
+{"gen": 28, "fit_mean": 0.8167, "fit_best": 1.0055, "win_mean": 0.4714, "m100_mean": 50.3, "games": 140, "secs": 257.5}
+{"gen": 29, "fit_mean": 0.6885, "fit_best": 0.9954, "win_mean": 0.35, "m100_mean": 49.8, "games": 140, "secs": 288.0}
+{"gen": 30, "fit_mean": 0.9837, "fit_best": 1.2087, "win_mean": 0.6214, "m100_mean": 51.7, "games": 140, "secs": 199.2, "vs_v62": "25/40", "vs_v62_m100": 52.9, "vs_bc2": "25/40", "vs_bc2_m100": 55.1}
+{"gen": 31, "fit_mean": 1.1411, "fit_best": 1.3998, "win_mean": 0.6786, "m100_mean": 60.6, "games": 140, "secs": 236.8}
+{"gen": 32, "fit_mean": 0.9243, "fit_best": 1.1991, "win_mean": 0.5643, "m100_mean": 57.0, "games": 140, "secs": 225.3}
+{"gen": 33, "fit_mean": 0.8854, "fit_best": 1.21, "win_mean": 0.55, "m100_mean": 51.2, "games": 140, "secs": 208.4}
+{"gen": 34, "fit_mean": 0.877, "fit_best": 1.1442, "win_mean": 0.5214, "m100_mean": 51.9, "games": 140, "secs": 229.9}
+{"gen": 35, "fit_mean": 0.8682, "fit_best": 1.0994, "win_mean": 0.5143, "m100_mean": 46.4, "games": 140, "secs": 205.3}
+{"gen": 36, "fit_mean": 0.9995, "fit_best": 1.24, "win_mean": 0.6071, "m100_mean": 59.9, "games": 140, "secs": 264.7}
+{"gen": 37, "fit_mean": 1.1452, "fit_best": 1.4592, "win_mean": 0.7071, "m100_mean": 56.4, "games": 140, "secs": 265.0}
+{"gen": 38, "fit_mean": 0.8974, "fit_best": 1.088, "win_mean": 0.5286, "m100_mean": 54.3, "games": 140, "secs": 271.4}
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\wasmtime\_func.py", line 234, in enter_wasm
+    yield byref(trap)
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\wasmtime\_func.py", line 103, in __call__
+    raise WasmtimeError._from_ptr(error)
+wasmtime._error.WasmtimeError: error while executing at wasm backtrace:
+    0:  0x2f292 - unswbc_engine.wasm!std::__2::function<std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>> (std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>> const&)> std::__2::__function::__policy_func<std::__2::function<std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>> (std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>> const&)> (Dragon const&)>::__call_func[abi:nqe230100]<ubc_run::$_0>(std::__2::__function::__policy_storage const*, Dragon const&)
+    1:  0x13cc0 - unswbc_engine.wasm!Game::TakeTurn(int)
+    2:  0x131a1 - unswbc_engine.wasm!Game::Run(std::__2::function<bool ()> const&)
+    3:  0x2f02e - unswbc_engine.wasm!ubc_run
+note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+
+Caused by:
+    python exception
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\Documents\battlecode\rl_worker.py", line 142, in worker_game
+    r = rl_env.play(task["map"], a, b, task["seed"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\Documents\battlecode\rl_env.py", line 347, in play
+    res = engine().run(raw, reply, died, spawn, lambda s: None, 0, seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\unswbc\engine.py", line 127, in run
+    code = exports["ubc_run"](store, map_ptr, len(encoded), debug, signed, out_ptr)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\wasmtime\_func.py", line 93, in __call__
+    with enter_wasm(store) as trap:
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\wasmtime\_func.py", line 240, in enter_wasm
+    maybe_raise_last_exn()
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\wasmtime\_func.py", line 250, in maybe_raise_last_exn
+    raise exn
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\wasmtime\_func.py", line 199, in trampoline
+    pyresults = func(*pyparams)
+                ^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Roaming\uv\tools\unswbc\Lib\site-packages\unswbc\engine.py", line 106, in _bot_spawn
+    bot_spawn(dragon_id, bytes(memory.read(store, ptr, ptr + length)))
+  File "C:\Users\Mio\Documents\battlecode\rl_env.py", line 298, in spawn
+    sides[teams[did]].spawn(did, init)
+  File "C:\Users\Mio\Documents\battlecode\rl_env.py", line 239, in spawn
+    p = subprocess.Popen([self.exe], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 1455] 页面文件太小，无法完成操作。
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Mio\Documents\battlecode\tune.py", line 179, in <module>
+    main()
+  File "C:\Users\Mio\Documents\battlecode\tune.py", line 139, in main
+    res = pool.map(worker_game, tasks, chunksize=1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mio\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 774, in get
+    raise self._value
+OSError: [WinError 1455] 页面文件太小，无法完成操作。
+{"gen": 39, "fit_mean": 0.9427, "fit_best": 1.167, "win_mean": 0.5786, "m100_mean": 53.2, "games": 140, "secs": 425.2}
+{"gen": 40, "fit_mean": 0.7852, "fit_best": 1.0894, "win_mean": 0.45, "m100_mean": 48.8, "games": 140, "secs": 371.5, "vs_v62": "125/200", "vs_v62_by_map": {"autarky": 10, "default": 17, "devil": 11, "dilemma": 10, "portals": 12, "queen_of_spades": 12, "schooltime": 11, "slithery_fight": 16, "trauma": 14, "trophy": 12}, "best": "0.625 @ gen 40"}
+{"gen": 41, "fit_mean": 1.1227, "fit_best": 1.2819, "win_mean": 0.7143, "m100_mean": 53.5, "games": 140, "secs": 407.1}
+{"gen": 42, "fit_mean": 0.9984, "fit_best": 1.3149, "win_mean": 0.5857, "m100_mean": 54.1, "games": 140, "secs": 516.3}
+{"gen": 43, "fit_mean": 0.8822, "fit_best": 1.1432, "win_mean": 0.5, "m100_mean": 49.5, "games": 140, "secs": 434.7}
+{"gen": 44, "fit_mean": 0.9369, "fit_best": 1.1203, "win_mean": 0.5429, "m100_mean": 57.1, "games": 140, "secs": 325.9}
+{"gen": 45, "fit_mean": 0.9523, "fit_best": 1.1009, "win_mean": 0.6071, "m100_mean": 48.2, "games": 140, "secs": 273.0}
+{"gen": 46, "fit_mean": 0.9269, "fit_best": 1.2213, "win_mean": 0.5429, "m100_mean": 54.9, "games": 140, "secs": 286.4}
+{"gen": 47, "fit_mean": 0.8848, "fit_best": 1.0928, "win_mean": 0.55, "m100_mean": 49.7, "games": 140, "secs": 236.3}
+{"gen": 48, "fit_mean": 0.7183, "fit_best": 0.972, "win_mean": 0.4071, "m100_mean": 48.7, "games": 140, "secs": 241.2}
+{"gen": 49, "fit_mean": 0.9695, "fit_best": 1.3469, "win_mean": 0.6214, "m100_mean": 43.5, "games": 140, "secs": 241.1}
+{"gen": 50, "fit_mean": 0.9835, "fit_best": 1.3408, "win_mean": 0.5929, "m100_mean": 49.6, "games": 140, "secs": 240.1, "vs_v62": "118/200", "vs_v62_by_map": {"autarky": 12, "default": 11, "devil": 10, "dilemma": 10, "portals": 10, "queen_of_spades": 12, "schooltime": 10, "slithery_fight": 14, "trauma": 14, "trophy": 15}, "best": "0.625 @ gen 40"}
+{"gen": 51, "fit_mean": 1.0348, "fit_best": 1.2432, "win_mean": 0.65, "m100_mean": 55.2, "games": 140, "secs": 226.0}
+{"gen": 52, "fit_mean": 0.8746, "fit_best": 1.114, "win_mean": 0.5, "m100_mean": 58.6, "games": 140, "secs": 290.2}

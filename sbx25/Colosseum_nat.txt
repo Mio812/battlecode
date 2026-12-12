@@ -1,0 +1,8 @@
+loaded c/c++ vs c/c++
+without --sandbox the seed repeats the pearls but not the bots' own random numbers
+seed 0x0000000000000007
+running round 2/500 --  last: 289ms  eta: 2m24s  dragons: 1 vs 2
+round 29: bot 0 (team A) died: lost a head-to-head
+round 29: bot 4 (team B) died: lost a head-to-head
+team B wins after 30 rounds (by elimination) (1.2s)
+wrote replay: sbx25\Colosseum_nat.replay

@@ -1,0 +1,85 @@
+37 games; teams with >= 8 games (first 150 rounds; deaths per game)
+team                     games   win  ate/dr  near2 dr@150  share deaths  L<=2  L3-5   L6+  head  wall  body  self split  @len   arg  suic
+solo😎                 74     5  1.00  0.2082  56.0%   60.6  0.814  445.8 237.4 208.2   0.2   7.4 357.0  55.0  26.4 493.2  4.29  2.27   0.0
+forgot to mention    264     4  1.00  0.1302  43.0%   63.8  0.522  308.2 161.5 125.0  21.8  37.2   0.0   2.5   0.0 363.0  4.65  2.13 268.5
+Sabotage-d            46     3  1.00  0.0972  34.5%   64.3  0.539  232.3 104.7 122.0   5.7  39.0 171.3  20.7   1.3 289.0  4.38  2.24   0.0
+Team SKKU            249     2  1.00  0.0984  39.8%   65.0  0.486  242.5 153.5  87.0   2.0  41.0 193.5   4.5   3.5 299.5  4.50  2.13   0.0
+tungtung67           566     5  0.80  0.0975  36.6%   61.0  0.496  213.4 173.8  34.2   5.4  29.2 164.4   1.2  18.6 266.0  5.98  3.64   0.0
+Sponge(Albert and    213     4  0.75  0.0771  33.6%   61.2  0.496  166.8 119.8  43.5   3.5  37.2  93.0  12.8  23.8 219.5  5.63  2.69   0.0
+calc                  20     4  0.75  0.1520  45.1%   59.0  0.547  337.8 267.2  64.0   6.5  27.5 252.8  57.5   0.0 387.2  4.87  2.77   0.0
+zitian               157     4  0.75  0.1204  42.7%   47.5  0.552  219.2 174.5  41.8   3.0  23.0 185.0  10.0   1.2 262.2  5.42  3.01   0.0
+Cutlery              306     5  0.60  0.0838  35.5%   58.2  0.600  151.8 128.0  23.6   0.2  27.0  64.6  10.4  49.8 201.2  6.58  4.58   0.0
+CURSEYOUBAYLE        784     2  0.50  0.1331  44.9%   66.0  0.537  355.5 205.0 148.0   2.5  24.0 296.5  18.0  17.0 412.0  4.44  2.08   0.0
+byte_force           959     4  0.25  0.1019  40.6%   64.8  0.462  253.8 140.8 111.5   1.5  37.0   0.0  40.2 176.5 310.5  4.22  2.08   0.0
+中国必须人能飞😡             801     6  0.17  0.1604  42.9%   51.0  0.466  362.2 337.5  24.7   0.0  27.3 330.3   0.7   3.8 402.5  6.73  4.47   0.0
+avid coders          187     2  0.00  0.1044  36.6%   62.5  0.476  235.5 127.0 104.5   4.0  25.0 182.0  26.0   2.5 289.0  4.47  2.30   0.0
+SSS                   91     4  0.00  0.1940   2.7%    1.8  0.100    7.0   0.0   0.2   6.8   0.8   0.0   0.0   6.2   1.8 14.00  3.00   0.0
+waddledee            907     2  0.00  0.1368  30.2%   41.5  0.386  269.0 213.5  53.5   2.0  37.5 107.5  45.5  78.5 302.5  5.86  3.60   0.0
+Eric Allen Le        241     2  0.00  0.0876  37.2%   64.0  0.512  199.5 107.0  88.0   4.5  49.0   0.0  45.0 105.5 256.0  4.63  2.00   0.0
+length-3+ deaths per game by surroundings (a head within 2 the round before) and cause:
+   solo😎              enemy  5.2 (head- 1.4,wall 3.6,other 0.2,self 0.0)  ally 202.8 (head- 1.2,wall 182.6,other 11.0,self 8.0)  alone  0.4 (head- 0.0,wall 0.2,other 0.0,self 0.2)
+   forgot to mention  enemy 23.0 (head- 12.5,wall 0.0,other 0.2,self 0.0)  ally 120.0 (head- 10.5,wall 0.0,other 0.2,self 0.0)  alone  3.8 (head- 0.8,wall 0.0,other 0.0,self 0.0)
+   Sabotage-d         enemy 26.0 (head- 14.3,wall 10.3,other 1.3,self 0.0)  ally 101.7 (head- 10.3,wall 88.3,other 3.0,self 0.0)  alone  0.0 (head- 0.0,wall 0.0,other 0.0,self 0.0)
+   Team SKKU          enemy 15.5 (head- 10.5,wall 5.0,other 0.0,self 0.0)  ally 73.0 (head- 12.0,wall 59.0,other 1.0,self 1.0)  alone  0.5 (head- 0.5,wall 0.0,other 0.0,self 0.0)
+   tungtung67         enemy 10.8 (head- 8.0,wall 2.4,other 0.2,self 0.2)  ally 28.0 (head- 3.2,wall 18.4,other 0.2,self 6.2)  alone  0.8 (head- 0.6,wall 0.0,other 0.2,self 0.0)
+   Sponge(Albert and  enemy 18.2 (head- 17.2,wall 0.2,other 0.0,self 0.8)  ally 26.0 (head- 7.5,wall 8.8,other 3.2,self 6.5)  alone  2.8 (head- 0.8,wall 1.5,other 0.0,self 0.5)
+   calc               enemy 12.8 (head- 10.2,wall 2.2,other 0.2,self 0.0)  ally 57.0 (head- 3.8,wall 39.2,other 14.0,self 0.0)  alone  0.8 (head- 0.5,wall 0.2,other 0.0,self 0.0)
+   zitian             enemy  9.8 (head- 7.2,wall 2.5,other 0.0,self 0.0)  ally 33.8 (head- 8.8,wall 21.2,other 3.0,self 0.8)  alone  1.2 (head- 1.2,wall 0.0,other 0.0,self 0.0)
+   Cutlery            enemy  7.2 (head- 7.0,wall 0.2,other 0.0,self 0.0)  ally 16.0 (head- 6.8,wall 4.8,other 2.0,self 2.4)  alone  0.6 (head- 0.6,wall 0.0,other 0.0,self 0.0)
+   CURSEYOUBAYLE      enemy 23.5 (head- 4.0,wall 18.5,other 1.0,self 0.0)  ally 126.5 (head- 5.0,wall 117.0,other 3.0,self 1.5)  alone  0.5 (head- 0.0,wall 0.5,other 0.0,self 0.0)
+   byte_force         enemy 16.8 (head- 9.5,wall 0.0,other 1.0,self 6.2)  ally 95.5 (head- 11.8,wall 0.0,other 10.5,self 73.2)  alone  0.8 (head- 0.0,wall 0.0,other 0.0,self 0.8)
+   中国必须人能飞😡           enemy  9.8 (head- 7.5,wall 2.3,other 0.0,self 0.0)  ally 14.8 (head- 9.3,wall 5.0,other 0.0,self 0.5)  alone  0.0 (head- 0.0,wall 0.0,other 0.0,self 0.0)
+   avid coders        enemy 13.5 (head- 3.5,wall 9.5,other 0.5,self 0.0)  ally 94.5 (head- 8.5,wall 75.0,other 9.5,self 1.5)  alone  0.5 (head- 0.5,wall 0.0,other 0.0,self 0.0)
+   SSS                enemy  0.8 (head- 0.8,wall 0.0,other 0.0,self 0.0)  ally  5.2 (head- 0.0,wall 0.0,other 0.0,self 5.2)  alone  1.0 (head- 0.0,wall 0.0,other 0.0,self 1.0)
+   waddledee          enemy 15.0 (head- 10.0,wall 3.0,other 0.5,self 1.5)  ally 38.5 (head- 8.5,wall 14.5,other 6.0,self 9.5)  alone  2.0 (head- 0.0,wall 0.0,other 1.0,self 1.0)
+   Eric Allen Le      enemy 17.5 (head- 13.5,wall 0.0,other 0.5,self 3.5)  ally 74.5 (head- 17.5,wall 0.0,other 15.0,self 42.0)  alone  0.5 (head- 0.0,wall 0.0,other 0.0,self 0.5)
+deaths inside dead-end branches per game (and length lost there):
+   solo😎              184.2  lost 508.6
+   forgot to mention  108.0  lost 340.8
+   Sabotage-d          78.3  lost 227.0
+   Team SKKU           49.5  lost 130.5
+   tungtung67         103.8  lost 218.2
+   Sponge(Albert and   69.2  lost 145.5
+   calc               108.5  lost 240.2
+   zitian              97.0  lost 202.5
+   Cutlery             79.4  lost 159.2
+   CURSEYOUBAYLE       94.5  lost 267.5
+   byte_force          87.8  lost 235.5
+   中国必须人能飞😡           154.5  lost 309.5
+   avid coders         87.0  lost 214.5
+   SSS                  4.8  lost  40.5
+   waddledee           83.0  lost 170.5
+   Eric Allen Le       12.5  lost  34.5
+material per game (first 150 rounds): eaten - lost in deaths = change;  material at 150
+   solo😎              eaten 1255.0  lost 1103.0  change +152.0  material@150  212.2  dragon-rounds   6028
+   forgot to mention  eaten 1081.5  lost  949.5  change +132.0  material@150  168.8  dragon-rounds   8309
+   Sabotage-d         eaten  780.0  lost  641.0  change +139.0  material@150  185.7  dragon-rounds   8025
+   Team SKKU          eaten  741.5  lost  612.5  change +129.0  material@150  161.0  dragon-rounds   7537
+   tungtung67         eaten  658.0  lost  499.0  change +159.0  material@150  164.2  dragon-rounds   6749
+   Sponge(Albert and  eaten  522.5  lost  404.2  change +118.2  material@150  166.5  dragon-rounds   6776
+   calc               eaten  916.0  lost  788.0  change +128.0  material@150  179.8  dragon-rounds   6028
+   zitian             eaten  625.5  lost  516.2  change +109.2  material@150  142.8  dragon-rounds   5197
+   Cutlery            eaten  501.6  lost  331.6  change +170.0  material@150  214.0  dragon-rounds   5987
+   CURSEYOUBAYLE      eaten 1031.5  lost  919.5  change +112.0  material@150  164.5  dragon-rounds   7750
+   byte_force         eaten  771.2  lost  649.0  change +122.2  material@150  157.0  dragon-rounds   7568
+   中国必须人能飞😡           eaten  846.3  lost  753.0  change  +93.3  material@150  156.2  dragon-rounds   5277
+   avid coders        eaten  743.5  lost  635.0  change +108.5  material@150  160.5  dragon-rounds   7124
+   SSS                eaten   61.2  lost   78.2  change  -17.0  material@150   23.8  dragon-rounds    316
+   waddledee          eaten  668.0  lost  605.0  change  +63.0  material@150  117.0  dragon-rounds   4882
+   Eric Allen Le      eaten  649.5  lost  534.5  change +115.0  material@150  162.5  dragon-rounds   7418
+   solo😎              split (length, arg): 4,2:91%  5,3:4%  5,2:1%  6,4:1%  7,5:0%  25,23:0%
+   forgot to mention  split (length, arg): 4,2:73%  5,3:12%  5,2:6%  6,2:4%  7,2:1%  9,2:0%
+   Sabotage-d         split (length, arg): 4,2:89%  5,2:3%  5,3:3%  6,3:1%  7,2:1%  7,3:0%
+   Team SKKU          split (length, arg): 4,2:89%  5,3:4%  5,2:1%  6,2:1%  6,4:1%  7,5:0%
+   tungtung67         split (length, arg): 4,2:39%  9,7:24%  5,2:10%  5,3:10%  6,2:8%  6,4:4%
+   Sponge(Albert and  split (length, arg): 4,2:41%  6,4:29%  5,2:8%  7,2:6%  5,3:5%  6,2:4%
+   calc               split (length, arg): 4,2:59%  6,4:20%  5,3:13%  7,5:2%  5,2:2%  8,6:1%
+   zitian             split (length, arg): 4,2:42%  6,4:30%  5,3:12%  5,2:6%  7,5:4%  6,2:1%
+   Cutlery            split (length, arg): 4,2:48%  9,7:37%  5,3:6%  6,4:2%  7,5:2%  8,6:1%
+   CURSEYOUBAYLE      split (length, arg): 4,2:85%  5,2:9%  5,3:1%  6,4:1%  6,2:1%  7,2:0%
+   byte_force         split (length, arg): 4,2:93%  5,2:4%  6,3:1%  7,3:1%  25,12:0%  12,6:0%
+   中国必须人能飞😡           split (length, arg): 6,4:24%  4,2:20%  9,7:18%  7,5:14%  8,6:14%  5,3:5%
+   avid coders        split (length, arg): 4,2:74%  5,3:11%  5,2:7%  6,4:5%  6,3:2%  7,3:0%
+   SSS                split (length, arg): 9,3:29%  13,3:14%  21,3:14%  14,3:14%  15,3:14%  17,3:14%
+   waddledee          split (length, arg): 4,2:54%  9,7:24%  6,4:9%  5,3:5%  5,2:2%  7,5:1%
+   Eric Allen Le      split (length, arg): 4,2:87%  5,2:5%  6,2:3%  7,2:2%  11,2:1%  25,2:0%

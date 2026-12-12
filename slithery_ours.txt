@@ -1,0 +1,40 @@
+12 games; teams with >= 8 games (first 150 rounds; deaths per game)
+team                     games   win  ate/dr  near2 dr@150  share deaths  L<=2  L3-5   L6+  head  wall  body  self split  @len   arg  suic
+Sabotage-d            -1     2  1.00  0.1045  39.4%   64.5  0.527  251.0 122.5 122.5   6.0  31.0 189.0  29.5   1.5 307.5  4.37  2.22   0.0
+bread first search    -1     2  1.00  0.0974  34.6%   62.5  0.534  246.5 186.5  59.0   1.0  14.0 111.0  52.5  69.0 301.0  4.79  2.35   0.0
+free trip to sydne    -1     2  1.00  0.1130  47.3%   64.5  0.568  279.5 196.0  66.0  17.5  17.0 189.0  66.5   7.0 336.5  5.41  3.30   0.0
+WeHaveQuizzes         -1     2  1.00  0.0581  32.5%   62.0  0.647   92.0  66.5  24.0   1.5  26.0  29.5  20.0  16.5 145.5  5.64  2.80   0.0
+Quant Merch Trader    -1     2  0.50  0.0918  35.8%   66.0  0.590  207.5 114.5  88.0   5.0  18.0  95.0  85.0   9.5 264.5  4.81  2.28   0.0
+Z-A                  939    12  0.25  0.1206  36.1%   57.3  0.429  280.3 131.6 147.7   1.1  22.8 220.2  29.7   7.7 329.4  4.51  2.10   0.0
+Heartbreaker          -1     2  0.00  0.1030  36.3%   63.0  0.560  225.0 139.5  72.5  13.0  52.0 167.5   5.5   0.0 278.5  5.74  2.97   0.0
+length-3+ deaths per game by surroundings (a head within 2 the round before) and cause:
+   Sabotage-d         enemy 26.5 (head- 12.0,wall 13.5,other 1.0,self 0.0)  ally 101.5 (head- 2.5,wall 96.0,other 2.0,self 1.0)  alone  0.5 (head- 0.5,wall 0.0,other 0.0,self 0.0)
+   bread first search enemy 11.5 (head- 5.5,wall 3.5,other 0.5,self 2.0)  ally 48.5 (head- 3.0,wall 16.5,other 11.0,self 18.0)  alone  0.0 (head- 0.0,wall 0.0,other 0.0,self 0.0)
+   free trip to sydne enemy 17.5 (head- 8.0,wall 5.5,other 3.5,self 0.5)  ally 63.0 (head- 2.5,wall 40.5,other 13.5,self 6.5)  alone  3.0 (head- 0.0,wall 1.5,other 1.5,self 0.0)
+   WeHaveQuizzes      enemy 12.0 (head- 10.5,wall 0.0,other 0.5,self 1.0)  ally 13.5 (head- 2.0,wall 5.5,other 2.0,self 4.0)  alone  0.0 (head- 0.0,wall 0.0,other 0.0,self 0.0)
+   Quant Merch Trader enemy 19.0 (head- 6.0,wall 12.0,other 1.0,self 0.0)  ally 73.5 (head- 2.5,wall 39.5,other 23.0,self 8.5)  alone  0.5 (head- 0.5,wall 0.0,other 0.0,self 0.0)
+   Z-A                enemy 24.2 (head- 8.3,wall 15.3,other 0.4,self 0.1)  ally 123.3 (head- 4.5,wall 110.8,other 6.6,self 1.5)  alone  1.2 (head- 0.1,wall 0.5,other 0.0,self 0.7)
+   Heartbreaker       enemy 13.5 (head- 9.5,wall 3.0,other 1.0,self 0.0)  ally 58.0 (head- 6.0,wall 49.5,other 2.5,self 0.0)  alone 14.0 (head- 0.0,wall 14.0,other 0.0,self 0.0)
+deaths inside dead-end branches per game (and length lost there):
+   Sabotage-d          90.5  lost 266.5
+   bread first search  58.5  lost 123.5
+   free trip to sydne  82.5  lost 188.5
+   WeHaveQuizzes        9.5  lost  22.0
+   Quant Merch Trader  76.0  lost 211.5
+   Z-A                118.9  lost 327.2
+   Heartbreaker        90.5  lost 243.0
+material per game (first 150 rounds): eaten - lost in deaths = change;  material at 150
+   Sabotage-d         eaten  820.5  lost  675.5  change +145.0  material@150  190.0  dragon-rounds   7855
+   bread first search eaten  708.5  lost  564.0  change +144.5  material@150  195.5  dragon-rounds   7270
+   free trip to sydne eaten  901.5  lost  737.0  change +164.5  material@150  194.0  dragon-rounds   7977
+   WeHaveQuizzes      eaten  427.0  lost  220.0  change +207.0  material@150  261.5  dragon-rounds   7348
+   Quant Merch Trader eaten  728.5  lost  555.0  change +173.5  material@150  227.5  dragon-rounds   7940
+   Z-A                eaten  845.2  lost  731.6  change +113.7  material@150  163.8  dragon-rounds   7010
+   Heartbreaker       eaten  796.5  lost  607.5  change +189.0  material@150  239.5  dragon-rounds   7736
+   Sabotage-d         split (length, arg): 4,2:87%  5,2:4%  5,3:3%  7,2:1%  6,4:1%  6,3:1%
+   bread first search split (length, arg): 4,2:71%  5,3:8%  6,4:7%  5,2:5%  6,2:2%  7,5:1%
+   free trip to sydne split (length, arg): 4,2:41%  6,4:23%  5,3:19%  6,3:4%  9,7:3%  7,5:3%
+   WeHaveQuizzes      split (length, arg): 4,2:69%  5,2:4%  5,3:3%  7,5:3%  7,2:2%  6,4:2%
+   Quant Merch Trader split (length, arg): 4,2:79%  5,3:7%  6,4:3%  5,2:3%  7,2:1%  8,6:1%
+   Z-A                split (length, arg): 4,2:88%  5,2:3%  5,3:3%  6,4:2%  7,5:1%  7,2:0%
+   Heartbreaker       split (length, arg): 4,2:50%  6,4:10%  8,6:8%  9,6:6%  5,2:6%  5,3:6%

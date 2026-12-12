@@ -1,0 +1,4 @@
+# created by `unswbc init`; v5 ships its per-map data files too
+[project]
+language = "py"
+include = [ "*.py", "mapdb/*.txt" ]

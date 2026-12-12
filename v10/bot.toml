@@ -1,0 +1,5 @@
+# created by `unswbc init`. Map data and parameters are compiled in (mapdb_blob.hpp, params_baked.hpp from
+# gen_cpp_data.py): the judge runs C++ bots with no files at run time.
+[project]
+language = "c++"
+include = [ "*.cpp", "*.hpp" ]

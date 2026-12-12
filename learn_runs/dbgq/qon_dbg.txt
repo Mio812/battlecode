@@ -1,0 +1,13 @@
+QON r0 id0 mode war map default known 1 qon 0 amQueen 0
+QON r1 id0 mode war map default known 1 qon 0 amQueen 0
+QON r2 id0 mode war map default known 1 qon 0 amQueen 0
+QON r0 id0 mode war map devil known 1 qon 0 amQueen 0
+QON r1 id0 mode war map devil known 1 qon 0 amQueen 0
+QON r2 id0 mode war map devil known 1 qon 0 amQueen 0
+QON r3 id0 mode war map devil known 1 qon 0 amQueen 0
+QON r4 id0 mode war map devil known 1 qon 0 amQueen 0
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1

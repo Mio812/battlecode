@@ -1,0 +1,662 @@
+MAP o_autarky
+QON r0 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r1 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r2 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r3 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r4 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r5 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r6 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r7 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r8 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r9 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r10 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r11 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r12 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r13 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r14 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r15 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r16 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r17 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r18 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r19 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r20 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r21 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r22 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r23 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r24 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r25 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r26 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r27 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r28 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r29 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r30 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r31 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r32 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r33 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r34 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r35 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r36 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r37 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r38 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r39 id0 mode growth map autarky known 1 qon 1 amQueen 1
+QON r40 id0 mode growth map autarky known 1 qon 1 amQueen 1
+MAP o_default
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_devil
+QON r0 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r1 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r2 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r3 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r4 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r5 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r6 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r7 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r8 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r9 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r10 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r11 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r12 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r13 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r14 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r15 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r16 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r17 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r18 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r19 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r20 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r21 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r22 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r23 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r24 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r25 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r26 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r27 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r28 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r29 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r30 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r31 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r32 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r33 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r34 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r35 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r36 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r37 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r38 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r39 id0 mode war map devil known 1 qon 1 amQueen 1
+QON r40 id0 mode war map devil known 1 qon 1 amQueen 1
+MAP o_dilemma
+QON r0 id0 mode war map  known 0 qon 1 amQueen 1
+QON r1 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r2 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r3 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r4 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r5 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r6 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r7 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r8 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r9 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r10 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r11 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r12 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r13 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r14 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r15 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r16 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r17 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r18 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r19 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r20 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r21 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r22 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r23 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r24 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r25 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r26 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r27 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r28 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r29 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r30 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r31 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r32 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r33 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r34 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r35 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r36 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r37 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r38 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r39 id0 mode war map dilemma known 1 qon 1 amQueen 1
+QON r40 id0 mode war map dilemma known 1 qon 1 amQueen 1
+MAP o_portals
+QON r0 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r1 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r2 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r3 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r4 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r5 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r6 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r7 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r8 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r9 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r10 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r11 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r12 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r13 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r14 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r15 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r16 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r17 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r18 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r19 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r20 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r21 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r22 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r23 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r24 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r25 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r26 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r27 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r28 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r29 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r30 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r31 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r32 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r33 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r34 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r35 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r36 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r37 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r38 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r39 id0 mode growth map portals known 1 qon 1 amQueen 1
+QON r40 id0 mode growth map portals known 1 qon 1 amQueen 1
+MAP o_queen_of_spades
+QON r0 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r1 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r2 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r3 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r4 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r5 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r6 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r7 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r8 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r9 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r10 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r11 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r12 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r13 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+QON r14 id0 mode war map queen_of_spades known 1 qon 1 amQueen 1
+MAP o_schooltime
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_slithery_fight
+QON r0 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r13 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r14 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r15 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r16 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r17 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r18 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r19 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r20 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r21 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r22 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r23 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r24 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r25 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r26 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r27 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r28 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r29 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r30 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r31 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r32 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r33 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r34 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r35 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r36 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r37 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r38 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r39 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+QON r40 id0 mode growth map slithery_fight known 1 qon 1 amQueen 1
+MAP o_trauma
+QON r0 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r21 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r22 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r23 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r24 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r25 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r26 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r27 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r28 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r29 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r30 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r31 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r32 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r33 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r34 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r35 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r36 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r37 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r38 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r39 id0 mode growth map trauma known 1 qon 1 amQueen 1
+QON r40 id0 mode growth map trauma known 1 qon 1 amQueen 1
+MAP o_trophy
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_unsw
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_australia
+QON r0 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_islands
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_maze
+QON r0 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map  known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map stronghold known 1 qon 1 amQueen 1
+QON r14 id0 mode growth map stronghold known 1 qon 1 amQueen 1
+QON r15 id0 mode growth map stronghold known 1 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_stripes
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_tower_defense
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
+MAP o_weakhold
+QON r0 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r1 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r2 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r3 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r4 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r5 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r6 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r7 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r8 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r9 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r10 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r11 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r12 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r13 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r14 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r15 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r16 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r17 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r18 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r19 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r20 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r21 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r22 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r23 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r24 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r25 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r26 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r27 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r28 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r29 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r30 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r31 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r32 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r33 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r34 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r35 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r36 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r37 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r38 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r39 id0 mode growth map ? known 0 qon 1 amQueen 1
+QON r40 id0 mode growth map ? known 0 qon 1 amQueen 1
